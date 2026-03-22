@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Himanshu Link Shortener</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+    <div class="card">
+
+        <!-- 🔥 BRAND NAME -->
+        <h1>🔗 Himanshu Tech</h1>
+        <p class="tagline">Create clean & short links instantly</p>
+
+        <form method="POST">
+            <input type="text" name="link" placeholder="Paste your long URL..." required>
+            <button type="submit">✨ Shorten Now</button>
+        </form>
+
+        {% if short_link %}
+        <div class="result">
+            <input type="text" id="shortLink" value="{{ short_link }}" readonly>
+            <button onclick="copyLink()">📋</button>
+        </div>
+        {% endif %}
+
+        <!-- 👤 AUTHOR -->
+        <p class="author">made by Himanshu 🚀</p>
+
+    </div>
+</div>
+
+<!-- 🔻 FOOTER -->
+<footer>
+    © 2026 Himanshu | All Rights Reserved
+</footer>
+
+<script>
+function copyLink() {
+    var copyText = document.getElementById("shortLink");
+    copyText.select();
+    document.execCommand("copy");
+}
+</script>
+
+</body>
+</html>

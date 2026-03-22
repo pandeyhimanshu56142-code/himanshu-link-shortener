@@ -1,0 +1,12 @@
+<h1>Admin Dashboard</h1>
+<table border="1">
+<tr><th>ID</th><th>Original</th><th>Short</th><th>Clicks</th></tr>
+{% for link in data %}
+<tr>
+<td>{{ link[0] }}</td>
+<td>{{ link[1] }}</td>
+<td>{{ link[2] }}</td>
+<td>{{ link[3] }}</td>
+</tr>
+{% endfor %}
+</table>
